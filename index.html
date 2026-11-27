@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>The Lime Beauty | Be The Beauty Version of You</title>
+<meta name="description" content="The Lime Beauty Salon - Bridal Makeup, Party Makeup, Facials, Skin Polish, Hair Treatments, Mani & Pedi. Wah Model Town, Wah. Book your appointment on WhatsApp." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+<link rel="icon" href="images/logo.jpg" type="image/jpeg" />
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="header" id="header">
+  <div class="container nav-wrap">
+    <a href="#home" class="brand">
+      <span class="brand-logo" aria-hidden="true">
+        <img src="images/logo.jpg" alt="" class="drop-logo" width="44" height="44" />
+      </span>
+      <span class="brand-text">
+        <strong>The Lime Beauty</strong>
+        <em data-en="Be The Beauty Version of you" data-ur="اپنے خوبصورت ترین روپ میں شامل ہوں">Be The Beauty Version of you</em>
+      </span>
+    </a>
+
+    <nav class="nav" id="nav">
+      <a href="#home"      data-en="Home"          data-ur="ہوم">Home</a>
+      <a href="#services"  data-en="Services"      data-ur="سروسز">Services</a>
+      <a href="#packages"  data-en="Packages"      data-ur="پیکجز">Packages</a>
+      <a href="#gallery"   data-en="Gallery"       data-ur="گیلری">Gallery</a>
+      <a href="#team"      data-en="Stylists"      data-ur="اسٹائلسٹس">Stylists</a>
+      <a href="#blog"      data-en="Blog"          data-ur="بلاگ">Blog</a>
+      <a href="#contact"   data-en="Contact"       data-ur="رابطہ">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="lang-btn" id="langBtn" aria-label="Switch language">
+        <span id="langLabel">اردو</span>
+      </button>
+      <a class="btn btn-gold hide-mobile" href="#booking" data-en="Book Now" data-ur="ابھی بک کریں">Book Now</a>
+      <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="home">
+  <div class="hero-bg" style="background-image:url('images/bridal-makeup.jpg')"></div>
+  <div class="hero-overlay"></div>
+  <div class="container hero-inner">
+    <div class="hero-badge" data-en="DISCOUNT 70% OFF" data-ur="70% رعایت">DISCOUNT 70% OFF</div>
+    <h1 data-en="Unleash your true beauty with our expert touch."
+        data-ur="اپنے اندرونی حسن کو ہمارے ماہرانہ ہاتھ سے بیرون لائیں۔">Unleash your true beauty with our expert touch.</h1>
+    <p data-en="Because you deserve to feel fabulous every day — The Lime Beauty, Wah Model Town."
+       data-ur="کیونکہ آپ ہر دن شاندار محسوس کرنے کے قابل ہیں — دی لائم بیوٹی، واہ ماڈل ٹاؤن۔">Because you deserve to feel fabulous every day — The Lime Beauty, Wah Model Town.</p>
+    <div class="hero-cta">
+      <a href="#booking" class="btn btn-gold btn-lg" data-en="Book Now" data-ur="ابھی بک کریں">Book Now</a>
+      <a href="https://wa.me/92306152272?text=Hello%20The%20Lime%20Beauty%2C%20I%20want%20to%20book%20an%20appointment."
+         target="_blank" rel="noopener" class="btn btn-ghost btn-lg">
+        <svg class="ic" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm5.8 14.1c-.25.69-1.44 1.32-1.99 1.36-.53.04-1.02.23-3.45-.72-2.92-1.15-4.77-4.14-4.92-4.34-.14-.2-1.18-1.57-1.18-3s.75-2.13 1.02-2.42c.27-.29.58-.36.78-.36.2 0 .39.002.56.01.18.01.42-.07.66.5.25.59.84 2.04.91 2.19.07.15.12.32.02.52-.1.2-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.03 1.12 1 2.06 1.31 2.35 1.46.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.2-.29.39-.24.66-.15.27.1 1.7.8 1.99.95.29.15.48.22.55.34.07.13.07.72-.18 1.41Z"/></svg>
+        <span data-en="WhatsApp Appointment" data-ur="واٹس ایپ اپائنٹمنٹ">WhatsApp Appointment</span>
+      </a>
+    </div>
+    <div class="hero-timing">
+      <span class="dot"></span>
+      <strong data-en="Timing:" data-ur="اوقات:">Timing:</strong>
+      <span data-en="Morning 10am to 6pm" data-ur="صبح 10 بجے سے شام 6 بجے تک">Morning 10am to 6pm</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MARQUEE ================= -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Bridal Makeup • Party Makeup • Facial • Skin Polish • Hair Keratin • Hair Rebonding • Mani &amp; Pedi Cure • Hair Color • Waxing •</span>
+    <span>Bridal Makeup • Party Makeup • Facial • Skin Polish • Hair Keratin • Hair Rebonding • Mani &amp; Pedi Cure • Hair Color • Waxing •</span>
+  </div>
+</div>
+
+<!-- ================= ABOUT ================= -->
+<section class="section about" id="about">
+  <div class="container grid-2">
+    <div class="about-img reveal">
+      <img src="images/salon-interior.jpg" alt="The Lime Beauty salon interior" loading="lazy" />
+      <div class="about-experience"><strong>7+</strong><span data-en="Years of Experience" data-ur="سال کا تجربہ">Years of Experience</span></div>
+    </div>
+    <div class="about-text reveal">
+      <span class="eyebrow" data-en="About The Salon" data-ur="سیلون کے بارے میں">About The Salon</span>
+      <h2 data-en="Glow With Confidence" data-ur="اعتماد کے ساتھ چمکیں">Glow With Confidence</h2>
+      <p data-en="Enhance your beauty with professional makeup for every special occasion. At The Lime Beauty, our expert stylists use premium products and modern techniques to give you a flawless look — from bridal glam to everyday glow."
+         data-ur="ہر خاص موقع کے لیے پروفیشنل میک اپ سے اپنی خوبصورتی کو بہتر بنائیں۔ دی لائم بیوٹی میں ہمارے ماہر اسٹائلسٹس بہترین مصنوعات اور جدید طریقوں سے آپ کو بے مثال روپ دیتے ہیں — برائیڈل گلیم سے لے کر روزمرہ چمک تک۔">Enhance your beauty with professional makeup for every special occasion. At The Lime Beauty, our expert stylists use premium products and modern techniques to give you a flawless look — from bridal glam to everyday glow.</p>
+      <ul class="ticks">
+        <li data-en="Certified &amp; experienced makeup artists" data-ur="سرٹیفائیڈ اور تجربہ کار میک اپ آرٹسٹس">Certified &amp; experienced makeup artists</li>
+        <li data-en="Hygienic tools &amp; premium products" data-ur="صاف ستھری آلے اور بہترین مصنوعات">Hygienic tools &amp; premium products</li>
+        <li data-en="Weekend deals up to 70% off" data-ur="ہفتے کی ڈیلز 70% تک رعایت">Weekend deals up to 70% off</li>
+        <li data-en="Home &amp; bridal service on request" data-ur="درخواست پر ہوم اور برائیڈل سروس">Home &amp; bridal service on request</li>
+      </ul>
+      <a href="#booking" class="btn btn-gold" data-en="Book Your Glow Now" data-ur="اپنی چمک ابھی بک کریں">Book Your Glow Now</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section class="section section-dark" id="services">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-en="What We Offer" data-ur="ہم کیا پیش کرتے ہیں">What We Offer</span>
+      <h2 data-en="Our Services" data-ur="ہماری سروسز">Our Services</h2>
+      <p data-en="Complete beauty care under one roof — makeup, skin, hair and nails."
+         data-ur="ایک ہی چھت کے نیچے مکمل بیوٹی کیئر — میک اپ، سکن، بال اور نیلز۔">Complete beauty care under one roof — makeup, skin, hair and nails.</p>
+    </div>
+
+    <div class="cards" id="serviceCards">
+      <!-- filled by JS from data -->
+    </div>
+  </div>
+</section>
+
+<!-- ================= PACKAGES / DEALS ================= -->
+<section class="section" id="packages">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-en="Special Offers" data-ur="خصوصی آفرز">Special Offers</span>
+      <h2 data-en="Packages &amp; Deals" data-ur="پیکجز اور ڈیلز">Packages &amp; Deals</h2>
+      <p data-en="Weekend only deals — every Saturday &amp; Sunday at The Lime Beauty."
+         data-ur="صرف ہفتے والے آفرز — ہر ہفتہ اور اتوار دی لائم بیوٹی میں۔">Weekend only deals — every Saturday &amp; Sunday at The Lime Beauty.</p>
+    </div>
+
+    <div class="deal-banner reveal">
+      <div class="deal-badge"><span data-en="ONLY" data-ur="صرف">ONLY</span><strong data-en="SATURDAY &amp; SUNDAY" data-ur="ہفتہ و اتوار">SATURDAY &amp; SUNDAY</strong><span data-en="DEAL" data-ur="ڈیل">DEAL</span></div>
+      <ul class="price-list">
+        <li><span data-en="Facials (Any)" data-ur="جامل (کوئی بھی)">Facials (Any)</span><b>1000/-</b></li>
+        <li><span data-en="Cleansing" data-ur="کلینسنگ">Cleansing</span><b>500/-</b></li>
+        <li><span data-en="Skin Polish" data-ur="سکن پولش">Skin Polish</span><b>800/-</b></li>
+        <li><span data-en="Whitening Bleach" data-ur="وائٹننگ بلیچ">Whitening Bleach</span><b>400/-</b></li>
+        <li><span data-en="Wax" data-ur="واکس">Wax</span><b>500/-</b></li>
+      </ul>
+      <a href="#booking" class="btn btn-dark" data-en="Book Your Glow Now" data-ur="اپنی چمک ابھی بک کریں">Book Your Glow Now</a>
+    </div>
+
+    <div class="pkg-grid">
+      <article class="pkg reveal">
+        <div class="pkg-img" style="background-image:url('images/party-makeup.jpg')"></div>
+        <div class="pkg-body">
+          <span class="pkg-tag" data-en="Makeup" data-ur="میک اپ">Makeup</span>
+          <h3 data-en="Glow With Confidence" data-ur="اعتماد کے ساتھ چمکیں">Glow With Confidence</h3>
+          <ul class="pkg-list">
+            <li data-en="Bridal Makeup" data-ur="برائیڈل میک اپ">Bridal Makeup</li>
+            <li data-en="Party Glam" data-ur="پارٹی گلیم">Party Glam</li>
+            <li data-en="Natural Look" data-ur="قدرتی روپ">Natural Look</li>
+            <li data-en="Photoshoot Style" data-ur="فوٹو شوٹ اسٹائل">Photoshoot Style</li>
+            <li data-en="Event Makeup" data-ur="ایونٹ میک اپ">Event Makeup</li>
+          </ul>
+          <div class="pkg-off">70% <span data-en="OFF" data-ur="ریبائی">OFF</span></div>
+          <a href="#booking" class="btn btn-gold btn-block" data-en="Book Now" data-ur="ابھی بک کریں">Book Now</a>
+        </div>
+      </article>
+
+      <article class="pkg reveal">
+        <div class="pkg-img" style="background-image:url('images/hair-treatment.jpg')"></div>
+        <div class="pkg-body">
+          <span class="pkg-tag" data-en="Hair" data-ur="بال">Hair</span>
+          <h3 data-en="Beauty Hair Treatment" data-ur="بیوٹی ہیئر ٹریٹمنٹ">Beauty Hair Treatment</h3>
+          <ul class="pkg-list">
+            <li data-en="Hair Color" data-ur="ہیئر کلر">Hair Color</li>
+            <li data-en="Hair Cut" data-ur="ہیئر کٹ">Hair Cut</li>
+            <li data-en="Hair Treatment" data-ur="ہیئر ٹریٹمنٹ">Hair Treatment</li>
+            <li data-en="Hair Stylish" data-ur="ہیئر اسٹائلش">Hair Stylish</li>
+            <li data-en="Keratin &amp; Rebonding" data-ur="کیراتن اور ری بانڈنگ">Keratin &amp; Rebonding</li>
+          </ul>
+          <div class="pkg-off">70% <span data-en="OFF" data-ur="ریبائی">OFF</span></div>
+          <a href="#booking" class="btn btn-gold btn-block" data-en="Book Now" data-ur="ابھی بک کریں">Book Now</a>
+        </div>
+      </article>
+
+      <article class="pkg reveal">
+        <div class="pkg-img" style="background-image:url('images/facial.jpg')"></div>
+        <div class="pkg-body">
+          <span class="pkg-tag" data-en="Skin &amp; Nails" data-ur="سکن اور نیلز">Skin &amp; Nails</span>
+          <h3 data-en="Skin Glow Package" data-ur="سکن گلو پیکج">Skin Glow Package</h3>
+          <ul class="pkg-list">
+            <li data-en="Facial &amp; Cleansing" data-ur="جامل اور کلینسنگ">Facial &amp; Cleansing</li>
+            <li data-en="Skin Polish" data-ur="سکن پولش">Skin Polish</li>
+            <li data-en="Whitening Bleach" data-ur="وائٹننگ بلیچ">Whitening Bleach</li>
+            <li data-en="Waxing" data-ur="واکسنگ">Waxing</li>
+            <li data-en="Mani &amp; Pedi Cure" data-ur="مینی اور پیڈی کیور">Mani &amp; Pedi Cure</li>
+          </ul>
+          <div class="pkg-off">70% <span data-en="OFF" data-ur="ریبائی">OFF</span></div>
+          <a href="#booking" class="btn btn-gold btn-block" data-en="Book Now" data-ur="ابھی بک کریں">Book Now</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= GALLERY ================= -->
+<section class="section section-dark" id="gallery">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-en="Our Work" data-ur="ہمارا کام">Our Work</span>
+      <h2 data-en="Our Gallery" data-ur="ہماری گیلری">Our Gallery</h2>
+      <p data-en="Some of the looks we created for our beautiful clients."
+         data-ur="ہماری خوبصورت کلائنٹس کے لیے بنائی گئی کچھ اسٹائلز۔">Some of the looks we created for our beautiful clients.</p>
+    </div>
+    <div class="gallery" id="galleryGrid">
+      <figure class="g-item"><img src="images/bridal-makeup.jpg" alt="Bridal makeup" loading="lazy"><figcaption data-en="Bridal Makeup" data-ur="برائیڈل میک اپ">Bridal Makeup</figcaption></figure>
+      <figure class="g-item"><img src="images/party-makeup.jpg" alt="Party makeup" loading="lazy"><figcaption data-en="Party Glam" data-ur="پارٹی گلیم">Party Glam</figcaption></figure>
+      <figure class="g-item"><img src="images/hair-treatment.jpg" alt="Hair treatment" loading="lazy"><figcaption data-en="Hair Treatment" data-ur="ہیئر ٹریٹمنٹ">Hair Treatment</figcaption></figure>
+      <figure class="g-item"><img src="images/facial.jpg" alt="Facial" loading="lazy"><figcaption data-en="Facial &amp; Skin" data-ur="جامل اور سکن">Facial &amp; Skin</figcaption></figure>
+      <figure class="g-item"><img src="images/manicure.jpg" alt="Manicure" loading="lazy"><figcaption data-en="Mani &amp; Pedi" data-ur="مینی اور پیڈی">Mani &amp; Pedi</figcaption></figure>
+      <figure class="g-item"><img src="images/salon-interior.jpg" alt="Salon interior" loading="lazy"><figcaption data-en="Our Salon" data-ur="ہمارا سیلون">Our Salon</figcaption></figure>
+      <figure class="g-item"><img src="images/waxing.jpg" alt="Waxing" loading="lazy"><figcaption data-en="Waxing" data-ur="واکسنگ">Waxing</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TEAM ================= -->
+<section class="section" id="team">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-en="The Talent" data-ur="ٹیلنٹ">The Talent</span>
+      <h2 data-en="Meet Our Expert Stylists" data-ur="ہمارے ماہر اسٹائلسٹس سے ملیں">Meet Our Expert Stylists</h2>
+      <p data-en="The talent behind your transformation." data-ur="آپ کی تبدیلی کے پیچھے کا ہنر۔">The talent behind your transformation.</p>
+    </div>
+    <div class="team" id="teamGrid"></div>
+  </div>
+</section>
+
+<!-- ================= BLOG ================= -->
+<section class="section section-dark" id="blog">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-en="Beauty Tips" data-ur="بیوٹی ٹپس">Beauty Tips</span>
+      <h2 data-en="Latest from Our Blog" data-ur="ہمارے بلاگ سے تازہ ترین">Latest from Our Blog</h2>
+      <p data-en="Tips, trends and transformations." data-ur="ٹپس، رجحانات اور تبدیلیاں۔">Tips, trends and transformations.</p>
+    </div>
+    <div class="blog-grid">
+      <article class="post reveal">
+        <div class="post-img" style="background-image:url('images/hair-treatment.jpg')"></div>
+        <div class="post-body">
+          <span class="post-date">2026</span>
+          <h3 data-en="5 Hair Colour Trends for 2026" data-ur="2026 کے 5 ہیئر کلر رجحانات">5 Hair Colour Trends for 2026</h3>
+          <p data-en="Discover the season's most requested shades and techniques at The Lime Beauty."
+             data-ur="دی لائم بیوٹی میں اس موسم کی سب سے زیادہ پسند کی گئی شیڈز اور تکنیکیں جانیں۔">Discover the season's most requested shades and techniques at The Lime Beauty.</p>
+          <a href="#booking" class="read-more" data-en="Read More" data-ur="مزید پڑھیں">Read More</a>
+        </div>
+      </article>
+      <article class="post reveal">
+        <div class="post-img" style="background-image:url('images/facial.jpg')"></div>
+        <div class="post-body">
+          <span class="post-date">2026</span>
+          <h3 data-en="Why a Scalp Massage Belongs in Your Routine" data-ur="سر کی مالش آپ کی روٹین میں کیوں ضروری ہے">Why a Scalp Massage Belongs in Your Routine</h3>
+          <p data-en="The science-backed benefits of regular scalp care and relaxation."
+             data-ur="باقاعدہ سکیلپ کی دیکھ بھال اور آرام کے سائنسی فوائد۔">The science-backed benefits of regular scalp care and relaxation.</p>
+          <a href="#booking" class="read-more" data-en="Read More" data-ur="مزید پڑھیں">Read More</a>
+        </div>
+      </article>
+      <article class="post reveal">
+        <div class="post-img" style="background-image:url('images/manicure.jpg')"></div>
+        <div class="post-body">
+          <span class="post-date">2026</span>
+          <h3 data-en="At-Home Manicure Maintenance Tips" data-ur="گھر پر مینیکیور کی دیکھ بھال کے ٹپس">At-Home Manicure Maintenance Tips</h3>
+          <p data-en="Keep your gel manicure flawless between salon visits with these simple steps."
+             data-ur="ان آسان طریقوں سے سیلون وزٹس کے درمیان اپنا جیل مینیکیور برقرار رکھیں۔">Keep your gel manicure flawless between salon visits with these simple steps.</p>
+          <a href="#booking" class="read-more" data-en="Read More" data-ur="مزید پڑھیں">Read More</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= BOOKING + CONTACT ================= -->
+<section class="section" id="booking">
+  <div class="container grid-2 contact-grid">
+    <div class="reveal">
+      <span class="eyebrow" data-en="Appointment" data-ur="اپائنمنٹ">Appointment</span>
+      <h2 data-en="Book Your Appointment" data-ur="اپنا اپائنمنٹ بک کریں">Book Your Appointment</h2>
+      <p data-en="Fill the form and we will confirm your booking on WhatsApp within minutes."
+         data-ur="فارم پُر کریں، ہم چند منٹوں میں واٹس ایپ پر آپ کی بکنگ کی تصدیق کریں گے۔">Fill the form and we will confirm your booking on WhatsApp within minutes.</p>
+
+      <form class="book-form" id="bookForm" novalidate>
+        <div class="row">
+          <label>
+            <span data-en="Your Name" data-ur="آپ کا نام">Your Name</span>
+            <input type="text" name="name" id="fName" required placeholder="e.g. Ayesha Khan" data-ph-en="e.g. Ayesha Khan" data-ph-ur="مثلاً عائشہ خان" />
+          </label>
+          <label>
+            <span data-en="Phone / WhatsApp" data-ur="فون / واٹس ایپ">Phone / WhatsApp</span>
+            <input type="tel" name="phone" id="fPhone" required placeholder="+92 3XX XXXXXXX" data-ph-en="+92 3XX XXXXXXX" data-ph-ur="+92 3XX XXXXXXX" />
+          </label>
+        </div>
+        <div class="row">
+          <label>
+            <span data-en="Service" data-ur="سروس">Service</span>
+            <select name="service" id="fService">
+              <option data-en="Bridal Makeup" data-ur="برائیڈل میک اپ">Bridal Makeup</option>
+              <option data-en="Party Makeup" data-ur="پارٹی میک اپ">Party Makeup</option>
+              <option data-en="Facial" data-ur="جامل">Facial</option>
+              <option data-en="Skin Polish" data-ur="سکن پولش">Skin Polish</option>
+              <option data-en="Hair Keratin" data-ur="ہیئر کیراتن">Hair Keratin</option>
+              <option data-en="Hair Straightening / Sticking" data-ur="ہیئر سٹرائٹننگ">Hair Straightening / Sticking</option>
+              <option data-en="Hair Rebonding" data-ur="ہیئر ری بانڈنگ">Hair Rebonding</option>
+              <option data-en="Mani &amp; Pedi Cure" data-ur="مینی اور پیڈی کیور">Mani &amp; Pedi Cure</option>
+              <option data-en="Hair Color / Cut" data-ur="ہیئر کلر / کٹ">Hair Color / Cut</option>
+              <option data-en="Waxing" data-ur="واکسنگ">Waxing</option>
+            </select>
+          </label>
+          <label>
+            <span data-en="Preferred Date" data-ur="پسندیدہ تاریخ">Preferred Date</span>
+            <input type="date" name="date" id="fDate" />
+          </label>
+        </div>
+        <label>
+          <span data-en="Message (optional)" data-ur="پیغام (اختیاری)">Message (optional)</span>
+          <textarea name="message" id="fMsg" rows="3" placeholder="Tell us about your event..." data-ph-en="Tell us about your event..." data-ph-ur="اپنے تقریب کے بارے میں بتائیں..."></textarea>
+        </label>
+        <button type="submit" class="btn btn-gold btn-lg btn-block">
+          <svg class="ic" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm5.8 14.1c-.25.69-1.44 1.32-1.99 1.36-.53.04-1.02.23-3.45-.72-2.92-1.15-4.77-4.14-4.92-4.34-.14-.2-1.18-1.57-1.18-3s.75-2.13 1.02-2.42c.27-.29.58-.36.78-.36.2 0 .39.002.56.01.18.01.42-.07.66.5.25.59.84 2.04.91 2.19.07.15.12.32.02.52-.1.2-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.03 1.12 1 2.06 1.31 2.35 1.46.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.2-.29.39-.24.66-.15.27.1 1.7.8 1.99.95.29.15.48.22.55.34.07.13.07.72-.18 1.41Z"/></svg>
+          <span data-en="Send on WhatsApp" data-ur="واٹس ایپ پر بھیجیں">Send on WhatsApp</span>
+        </button>
+        <p class="form-note" id="formNote" role="status"></p>
+      </form>
+    </div>
+
+    <aside class="info-cards reveal" id="contact">
+      <div class="info-card">
+        <div class="ic-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-5.6-7-11a7 7 0 1 1 14 0c0 5.4-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+        </div>
+        <div>
+          <h4 data-en="Our Location" data-ur="ہمارا مقام">Our Location</h4>
+          <p data-en="Asim Plaza, Street No. 10, Phase 1, Wah Model Town, Wah, Rawalpindi"
+             data-ur="اسم پلازا، گلی نمبر 10، فیز 1، واہ ماڈل ٹاؤن، واہ، راولپنڈی">Asim Plaza, Street No. 10, Phase 1, Wah Model Town, Wah, Rawalpindi</p>
+          <a class="link" target="_blank" rel="noopener"
+             href="https://www.google.com/maps/search/?api=1&query=Asim+Plaza+Street+10+Phase+1+Wah+Model+Town+Wah"
+             data-en="Open in Google Maps" data-ur="گوگل میپس میں کھولیں">Open in Google Maps</a>
+        </div>
+      </div>
+
+      <div class="info-card">
+        <div class="ic-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
+        </div>
+        <div>
+          <h4 data-en="Call / WhatsApp" data-ur="کال / واٹس ایپ">Call / WhatsApp</h4>
+          <p><strong>Shagufta Malik</strong><br><a href="tel:+92306152272">+92 306 1522272</a></p>
+          <p><strong>Asma Azhar</strong><br><a href="tel:+923475197606">+92 347 5197606</a></p>
+        </div>
+      </div>
+
+      <div class="info-card">
+        <div class="ic-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></svg>
+        </div>
+        <div>
+          <h4 data-en="Opening Timing" data-ur="کھلنے کا وقت">Opening Timing</h4>
+          <p data-en="Morning 10:00 am to 6:00 pm — Open all week"
+             data-ur="صبح 10:00 بجے سے شام 6:00 بجے تک — ہفتے بھر کھلا">Morning 10:00 am to 6:00 pm — Open all week</p>
+          <p class="muted" data-en="Weekend deals: Saturday &amp; Sunday" data-ur="ہفتے والی ڈیلز: ہفتہ و اتوار">Weekend deals: Saturday &amp; Sunday</p>
+        </div>
+      </div>
+
+      <div class="info-card">
+        <div class="ic-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m3 8 9 5 9-5"/></svg>
+        </div>
+        <div>
+          <h4 data-en="Follow Us" data-ur="ہمیں فالو کریں">Follow Us</h4>
+          <div class="socials">
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7h-2.5V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.4h-1.2c-1.2 0-1.6.8-1.6 1.6V12h2.7l-.4 2.9h-2.3v7A10 10 0 0 0 22 12Z"/></svg>
+            </a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="https://wa.me/92306152272" target="_blank" rel="noopener" aria-label="WhatsApp">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm5.8 14.1c-.25.69-1.44 1.32-1.99 1.36-.53.04-1.02.23-3.45-.72-2.92-1.15-4.77-4.14-4.92-4.34-.14-.2-1.18-1.57-1.18-3s.75-2.13 1.02-2.42c.27-.29.58-.36.78-.36.2 0 .39.002.56.01.18.01.42-.07.66.5.25.59.84 2.04.91 2.19.07.15.12.32.02.52-.1.2-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.03 1.12 1 2.06 1.31 2.35 1.46.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.2-.29.39-.24.66-.15.27.1 1.7.8 1.99.95.29.15.48.22.55.34.07.13.07.72-.18 1.41Z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <div class="container map-wrap reveal">
+    <iframe
+      title="The Lime Beauty location map"
+      src="https://maps.google.com/maps?q=Asim%20Plaza%20Street%2010%20Phase%201%20Wah%20Model%20Town%20Wah&t=&z=15&ie=UTF8&iwloc=&output=embed"
+      loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <a href="#home" class="brand footer-brand">
+        <span class="brand-logo" aria-hidden="true">
+          <img src="images/logo.jpg" alt="" class="drop-logo" width="44" height="44" />
+        </span>
+        <span class="brand-text">
+          <strong>The Lime Beauty</strong>
+          <em data-en="Be The Beauty Version of you" data-ur="اپنے خوبصورت ترین روپ میں شامل ہوں">Be The Beauty Version of you</em>
+        </span>
+      </a>
+      <p class="muted" data-en="Unleash your true beauty with our expert touch. Because you deserve to feel fabulous every day."
+         data-ur="اپنے اندرونی حسن کو ہمارے ماہرانہ ہاتھ سے بیرون لائیں۔ کیونکہ آپ ہر دن شاندار محسوس کرنے کے قابل ہیں۔">Unleash your true beauty with our expert touch. Because you deserve to feel fabulous every day.</p>
+    </div>
+    <div>
+      <h4 data-en="Quick Links" data-ur="فوری لنکس">Quick Links</h4>
+      <a href="#services" data-en="Services" data-ur="سروسز">Services</a>
+      <a href="#packages" data-en="Packages" data-ur="پیکجز">Packages</a>
+      <a href="#gallery"  data-en="Gallery"  data-ur="گیلری">Gallery</a>
+      <a href="#contact"  data-en="Contact"  data-ur="رابطہ">Contact</a>
+    </div>
+    <div>
+      <h4 data-en="Contact" data-ur="رابطہ">Contact</h4>
+      <p class="muted">Asim Plaza, Street No. 10,<br>Phase 1, Wah Model Town, Wah</p>
+      <p><a href="tel:+92306152272">+92 306 1522272</a><br><a href="tel:+923475197606">+92 347 5197606</a></p>
+      <p class="muted" data-en="Morning 10am to 6pm" data-ur="صبح 10 بجے سے شام 6 بجے تک">Morning 10am to 6pm</p>
+    </div>
+    <div>
+      <h4 data-en="Book Now" data-ur="ابھی بک کریں">Book Now</h4>
+      <p class="muted" data-en="Get 70% off on weekend deals — limited slots."
+         data-ur="ہفتے والی ڈیلز میں 70% رعایت — محدود جگہیں۔">Get 70% off on weekend deals — limited slots.</p>
+      <a class="btn btn-gold" href="https://wa.me/92306152272?text=Hello%20The%20Lime%20Beauty%2C%20I%20want%20to%20book%20an%20appointment." target="_blank" rel="noopener">WhatsApp Now</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <span>© <span id="year"></span> The Lime Beauty. <span data-en="All rights reserved." data-ur="جملہ حقوق محفوظ ہیں۔">All rights reserved.</span></span>
+      <span data-en="Be The Beauty Version of you" data-ur="اپنے خوبصورت ترین روپ میں شامل ہوں">Be The Beauty Version of you</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating WhatsApp -->
+<a class="wa-float" href="https://wa.me/92306152272?text=Hello%20The%20Lime%20Beauty%2C%20I%20want%20to%20book%20an%20appointment." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm5.8 14.1c-.25.69-1.44 1.32-1.99 1.36-.53.04-1.02.23-3.45-.72-2.92-1.15-4.77-4.14-4.92-4.34-.14-.2-1.18-1.57-1.18-3s.75-2.13 1.02-2.42c.27-.29.58-.36.78-.36.2 0 .39.002.56.01.18.01.42-.07.66.5.25.59.84 2.04.91 2.19.07.15.12.32.02.52-.1.2-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.03 1.12 1 2.06 1.31 2.35 1.46.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.2-.29.39-.24.66-.15.27.1 1.7.8 1.99.95.29.15.48.22.55.34.07.13.07.72-.18 1.41Z"/></svg>
+  <span data-en="Book on WhatsApp" data-ur="واٹس ایپ پر بک کریں">Book on WhatsApp</span>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
